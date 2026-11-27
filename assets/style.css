@@ -1,0 +1,476 @@
+/* EmoVision AI - High-End Engineering Analytics Theme (Obsidian & Slate) */
+:root {
+  --bg-primary: #090D16;
+  --bg-secondary: #0F172A;
+  --bg-elevated: #162034;
+  --card-bg: #0F172A;
+  --border-subtle: #1E293B;
+  --border-accent: #334155;
+  --text-main: #F8FAFC;
+  --text-muted: #94A3B8;
+  --text-dim: #64748B;
+  --color-primary: #0284C7;
+  --color-cyan: #0EA5E9;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+}
+
+body {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-main) !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Custom Sleek Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #090D16;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Header Styling - Clean Engineering / Enterprise Aesthetic */
+.header-container {
+  background: #0F172A;
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.brand-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #F8FAFC;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.15rem;
+}
+
+.brand-subtitle {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+
+/* Status Badges */
+.badge-cpu {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+  color: #34D399 !important;
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.badge-model {
+  background-color: rgba(2, 132, 199, 0.1) !important;
+  color: #38BDF8 !important;
+  border: 1px solid rgba(2, 132, 199, 0.25);
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* Engineering Elevated Cards */
+.analytics-card {
+  background: var(--card-bg) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 8px !important;
+  padding: 1.25rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  transition: border-color 0.2s ease;
+  height: 100%;
+}
+
+.analytics-card:hover {
+  border-color: var(--border-accent) !important;
+}
+
+.card-title-custom {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-main);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* KPI Stat Cards */
+.kpi-card {
+  background: #0F172A !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 8px !important;
+  padding: 1rem 1.25rem;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.kpi-card:hover {
+  border-color: #334155 !important;
+}
+
+.kpi-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #0284C7;
+}
+
+.kpi-label {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: 0.4rem;
+  display: flex;
+  align-items: center;
+}
+
+.kpi-value {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #F8FAFC;
+  margin-bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.kpi-subtext {
+  font-size: 0.76rem;
+  color: var(--text-dim);
+  margin-top: 0.25rem;
+}
+
+/* Upload Dropzone */
+.upload-dropzone {
+  border: 1px dashed #334155 !important;
+  border-radius: 8px !important;
+  background: rgba(15, 23, 42, 0.6) !important;
+  padding: 1.25rem 1rem !important;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.upload-dropzone:hover {
+  border-color: #0284C7 !important;
+  background: rgba(2, 132, 199, 0.05) !important;
+}
+
+/* Navigation Tabs */
+.nav-tabs {
+  border-bottom: 1px solid var(--border-subtle) !important;
+  gap: 0.25rem;
+}
+
+.nav-tabs .nav-link {
+  color: var(--text-muted) !important;
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 2px solid transparent !important;
+  padding: 0.65rem 1.1rem !important;
+  font-weight: 500;
+  font-size: 0.88rem;
+  transition: all 0.15s ease;
+}
+
+.nav-tabs .nav-link:hover {
+  color: var(--text-main) !important;
+  border-bottom-color: #475569 !important;
+}
+
+.nav-tabs .nav-link.active {
+  color: #38BDF8 !important;
+  font-weight: 600;
+  border-bottom: 2px solid #0284C7 !important;
+  background: transparent !important;
+}
+
+/* Preset Buttons - Sleek Engineering Look */
+.btn-preset {
+  background: #162034 !important;
+  border: 1px solid #334155 !important;
+  color: #CBD5E1 !important;
+  font-size: 0.78rem !important;
+  padding: 0.45rem 0.65rem !important;
+  border-radius: 6px !important;
+  font-weight: 500;
+  transition: all 0.15s ease !important;
+}
+
+.btn-preset:hover {
+  background: #1E293B !important;
+  border-color: #0284C7 !important;
+  color: #FFFFFF !important;
+}
+
+/* Live Camera Button */
+.btn-camera {
+  background: rgba(16, 185, 129, 0.12) !important;
+  border: 1px solid rgba(16, 185, 129, 0.35) !important;
+  color: #34D399 !important;
+  font-size: 0.82rem !important;
+  padding: 0.45rem 0.85rem !important;
+  border-radius: 6px !important;
+  font-weight: 600;
+  transition: all 0.15s ease !important;
+}
+
+.btn-camera:hover {
+  background: rgba(16, 185, 129, 0.22) !important;
+  color: #FFFFFF !important;
+  border-color: #10B981 !important;
+}
+
+/* ========================================================================== */
+/* SLIDER STYLING - HIGH CONTRAST & VISIBILITY (FIXES USER ISSUE)             */
+/* ========================================================================== */
+.rc-slider {
+  margin: 10px 0 25px 0 !important;
+}
+
+.rc-slider-rail {
+  background-color: #1E293B !important;
+  height: 6px !important;
+  border-radius: 4px !important;
+}
+
+.rc-slider-track {
+  background: #0284C7 !important;
+  height: 6px !important;
+  border-radius: 4px !important;
+}
+
+.rc-slider-handle {
+  width: 16px !important;
+  height: 16px !important;
+  margin-top: -5px !important;
+  background-color: #38BDF8 !important;
+  border: 2px solid #FFFFFF !important;
+  box-shadow: 0 0 6px rgba(56, 189, 248, 0.6) !important;
+  opacity: 1 !important;
+  cursor: pointer !important;
+}
+
+.rc-slider-handle:hover,
+.rc-slider-handle:active {
+  box-shadow: 0 0 10px #38BDF8 !important;
+  transform: scale(1.15);
+}
+
+.rc-slider-dot {
+  background-color: #334155 !important;
+  border-color: #1E293B !important;
+  width: 8px !important;
+  height: 8px !important;
+  top: -1px !important;
+}
+
+.rc-slider-dot-active {
+  background-color: #38BDF8 !important;
+  border-color: #0284C7 !important;
+}
+
+/* Explicit high-contrast text for marks (0%, 25%, 50%, etc.) in legacy & modern Dash */
+.rc-slider-mark-text,
+.dash-slider-mark,
+.dash-range-slider-mark,
+[class*="slider-mark"],
+.dash-slider-mark-text {
+  color: #CBD5E1 !important;
+  font-size: 0.78rem !important;
+  font-weight: 600 !important;
+  margin-top: 8px !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", monospace, sans-serif !important;
+  opacity: 1 !important;
+}
+
+.rc-slider-mark-text-active,
+.dash-slider-mark-active {
+  color: #38BDF8 !important;
+}
+
+/* Hide annoying misplaced white number input box & tooltips */
+.rc-slider-tooltip,
+.rc-slider-tooltip-inner,
+.dash-slider-input,
+.dash-range-slider-input,
+.dash-range-slider-max-input,
+.dash-range-slider-min-input,
+.dash-input-container,
+input[type="number"].dash-range-slider-max-input,
+input.dash-input-container {
+  display: none !important;
+  visibility: hidden !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Toggle Switch */
+.form-check-input:checked {
+  background-color: #0284C7 !important;
+  border-color: #0284C7 !important;
+}
+
+/* Image preview containers */
+.preview-img-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #090D16;
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  overflow: hidden;
+  min-height: 250px;
+}
+
+.preview-img {
+  max-width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+/* Preprocessing Stages */
+.stage-card {
+  background: #090D16;
+  border: 1px solid #1E293B;
+  border-radius: 6px;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.stage-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+}
+
+/* Emotion Badges (Replaces Emojis with FontAwesome Badges) */
+.emotion-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.emotion-happy {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34D399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.emotion-angry {
+  background: rgba(239, 68, 68, 0.15);
+  color: #F87171;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.emotion-sad {
+  background: rgba(59, 130, 246, 0.15);
+  color: #60A5FA;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.emotion-surprise {
+  background: rgba(245, 158, 11, 0.15);
+  color: #FBBF24;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.emotion-neutral {
+  background: rgba(148, 163, 184, 0.15);
+  color: #CBD5E1;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+.emotion-fear {
+  background: rgba(249, 115, 22, 0.15);
+  color: #FB923C;
+  border: 1px solid rgba(249, 115, 22, 0.3);
+}
+
+.emotion-disgust {
+  background: rgba(139, 92, 246, 0.15);
+  color: #A78BFA;
+  border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+/* Webcam Modal Styling */
+.modal-content {
+  background-color: #0F172A !important;
+  border: 1px solid #334155 !important;
+  color: #F8FAFC !important;
+}
+
+.modal-header {
+  border-bottom: 1px solid #1E293B !important;
+}
+
+.modal-footer {
+  border-top: 1px solid #1E293B !important;
+}
+
+#webcam-video-container {
+  background: #000;
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+  min-height: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#webcam-video {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  transform: scaleX(-1); /* Mirror camera */
+}
+
+/* Loading Spinner */
+._dash-loading {
+  margin: auto;
+  color: #0284C7 !important;
+}
