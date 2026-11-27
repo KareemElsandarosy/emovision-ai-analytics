@@ -130,16 +130,3 @@ http://127.0.0.1:8050/
 | **Inference Latency** | ~15 ms to 80 ms per face frame |
 | **Face Detection** | OpenCV Haar Cascade with automated ASCII-path fallback |
 | **Pre-computed Cache** | `data/eval_results.json` ensures zero CPU freeze on evaluation tab load |
-
----
-
-## 👨‍💻 Author
-
-**Kareem Elsandarosy**
-- GitHub: [@KareemElsandarosy](https://github.com/KareemElsandarosy)
-- Email: kareemelsandarosy2@gmail.com
-
----
-
-## 📄 License
-This project is open-source and available under the [MIT License](LICENSE).
